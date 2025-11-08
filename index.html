@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panel Emergency Hamburg</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #1e1e2f;
+        color: #fff;
+        margin: 0;
+        padding: 0;
+    }
+    header {
+        background: #3498db;
+        padding: 20px;
+        text-align: center;
+    }
+    header h1 {
+        margin: 0;
+    }
+    main {
+        max-width: 800px;
+        margin: 20px auto;
+        padding: 0 20px;
+    }
+    .section {
+        background: #2c2c3e;
+        padding: 15px;
+        border-radius: 10px;
+        margin-bottom: 15px;
+    }
+    h2 {
+        color: #00FF00;
+    }
+    ul {
+        list-style-type: none;
+        padding-left: 0;
+    }
+    li {
+        padding: 5px 0;
+        border-bottom: 1px solid #444;
+    }
+    footer {
+        text-align: center;
+        padding: 10px;
+        background: #111;
+        color: #888;
+        margin-top: 20px;
+    }
+</style>
+</head>
+<body>
+<header>
+    <h1>Emergency Hamburg - Panel des Commandes</h1>
+</header>
+<main>
+    <div class="section">
+        <h2>🧍 Commandes Utilisateur</h2>
+        <ul>
+            <li>!ping → Vérifie si le bot répond</li>
+            <li>!ServeursInfo → Affiche les infos du serveur</li>
+            <li>!statsPLR @membre → Affiche les stats d’un membre</li>
+            <li>!panel → Ouvre ce panel web</li>
+        </ul>
+    </div>
+    <div class="section">
+        <h2>⚙️ Commandes Admin</h2>
+        <ul>
+            <li>!AnnPlay → Annonce une nouvelle partie</li>
+            <li>!clear [nombre/all] → Supprime un nombre ou tous les messages</li>
+            <li>!wanted [pseudo] [raison] → Crée une fiche de recherche pour un joueur</li>
+            <li>!wantedGang [Nom] [Description] [Raison] → Crée une fiche de gang recherché</li>
+            <li>!kick [@joueur/ID] [raison] → Kick un membre</li>
+            <li>!warn [@joueur/ID] [raison] → Avertit un membre</li>
+        </ul>
+    </div>
+</main>
+<footer>
+    Emergency Hamburg • Panel Web
+</footer>
+</body>
+</html>
